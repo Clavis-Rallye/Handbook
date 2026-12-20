@@ -9,11 +9,8 @@ on:
     # Don't trigger on doc-only changes that don't affect the build (rare; keep broad for safety)
   workflow_dispatch: {}
 
-# Pages-required permissions (per actions/deploy-pages docs)
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 # Allow one in-flight deploy at a time; do NOT cancel an in-progress deploy
 # (a half-deployed site is worse than a queued one)
@@ -53,6 +50,10 @@ jobs:
     name: Deploy to GitHub Pages
     needs: build
     runs-on: ubuntu-latest
+    # Only this job may publish to Pages (per the actions/deploy-pages docs).
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
