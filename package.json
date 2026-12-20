@@ -1,0 +1,21 @@
+{
+  "name": "clavis-handbuch",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.5.0"
+  },
+  "engines": {
+    "node": ">=20.0"
+  },
+  "overrides": {
+    "vite": "^6.4.3"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}

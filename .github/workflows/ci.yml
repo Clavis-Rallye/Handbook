@@ -1,0 +1,70 @@
+# PR validation for the handbook. Closes the gap that deploy.yml and
+# docker-publish.yml only run on push to main — before this, a broken
+# VitePress build or Dockerfile merged silently and surfaced first in the
+# main-branch image build (or worse, on the deployed site).
+#
+# Two checks, no publishing:
+#   - the VitePress site builds (same command deploy.yml runs)
+#   - the container image builds (same Dockerfile docker-publish.yml pushes)
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch: {}
+
+concurrency:
+  group: docs-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-site:
+    name: Build VitePress
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build site
+        run: npm run docs:build
+
+      # The release pages are a public register: they speak about the
+      # application and never about the project around it. The check
+      # fails on contract, money, client names and internal numbers.
+      - name: Public register check
+        run: python3 scripts/check-public-register.py docs/releases docs/en/releases
+
+      # The image is public: anyone can download the built site and nginx.conf
+      # in it. This step fails when either contains something that looks like a
+      # key, a token or a password. Measured on the published image on
+      # 2026-10-01: 0 findings.
+      - name: No secrets in the image content
+        run: |
+          mkdir -p /tmp/image-content
+          cp -r docs/.vitepress/dist nginx.conf /tmp/image-content/
+          docker run --rm -v /tmp/image-content:/scan:ro aquasec/trivy:0.67.2 \
+            fs --quiet --scanners secret --exit-code 1 /scan
+
+  build-image:
+    name: Build image (no push)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v4
+
+      - name: Build
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          push: false
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

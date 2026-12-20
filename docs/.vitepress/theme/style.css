@@ -1,0 +1,241 @@
+/* ============================================================
+ * Clavis Brand Theme — VitePress CSS variable overrides
+ * Mapped from the design tokens of the application (Material 3)
+ * ============================================================ */
+
+:root {
+  /* -------- Typography -------- */
+  --vp-font-family-base: 'Noto Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  --vp-font-family-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* -------- Brand — Primary Blue scale -------- */
+  --vp-c-brand-1: #1D47A4;            /* Primary/40 — main interactive */
+  --vp-c-brand-2: #244FAE;            /* Primary/50 — hover */
+  --vp-c-brand-3: #0F3E99;            /* Primary/30 — active */
+  --vp-c-brand-soft: #E6E9F4;         /* Primary/95 — soft background */
+  --vp-c-brand-1-rgb: 29, 71, 164;
+
+  /* -------- Surface + text — M3 light -------- */
+  --vp-c-bg: #FEF7FF;                 /* M3 Surface */
+  --vp-c-bg-alt: #F5F5F5;             /* Section background */
+  --vp-c-bg-soft: #F5F5F5;
+  --vp-c-bg-elv: #FFFFFF;             /* Elevated surface (cards) */
+  --vp-c-text-1: #1D1B20;             /* Neutral/10 — On Surface */
+  --vp-c-text-2: #49454F;             /* On Surface Variant */
+  --vp-c-text-3: #79747E;
+  --vp-c-border: #CAC4D0;             /* Outline Variant */
+  --vp-c-divider: #CAC4D0;
+  --vp-c-gutter: #E6E0E9;
+
+  /* -------- Default (neutral) -------- */
+  --vp-c-default-1: var(--vp-c-text-1);
+  --vp-c-default-2: var(--vp-c-text-2);
+  --vp-c-default-3: var(--vp-c-text-3);
+  --vp-c-default-soft: var(--vp-c-bg-soft);
+
+  /* -------- Semantic — derived from M3 role colors -------- */
+  /* Tip = Tertiary Green */
+  --vp-c-tip-1: #5B845B;              /* Tertiary/30 */
+  --vp-c-tip-2: #649664;              /* Tertiary/40 */
+  --vp-c-tip-3: #6FA870;              /* Tertiary/50 */
+  --vp-c-tip-soft: #D3E9D5;           /* Tertiary/95 */
+
+  /* Note = Primary Blue (alias of brand) */
+  --vp-c-note-1: var(--vp-c-brand-1);
+  --vp-c-note-2: var(--vp-c-brand-2);
+  --vp-c-note-3: var(--vp-c-brand-3);
+  --vp-c-note-soft: var(--vp-c-brand-soft);
+
+  /* Warning = Secondary Yellow */
+  --vp-c-warning-1: #FBC007;          /* Secondary/30 */
+  --vp-c-warning-2: #FBD916;          /* Secondary/40 */
+  --vp-c-warning-3: #FAA700;          /* Secondary/20 */
+  --vp-c-warning-soft: #FFFDE6;       /* Secondary/95 */
+
+  /* Danger / Important = Error Red */
+  --vp-c-danger-1: #B3261E;           /* Error/40 */
+  --vp-c-danger-2: #DC362E;           /* Error/50 */
+  --vp-c-danger-3: #8C1D18;           /* Error/30 */
+  --vp-c-danger-soft: #F9DEDC;        /* Error/90 */
+
+  --vp-c-important-1: var(--vp-c-danger-1);
+  --vp-c-important-2: var(--vp-c-danger-2);
+  --vp-c-important-3: var(--vp-c-danger-3);
+  --vp-c-important-soft: var(--vp-c-danger-soft);
+
+  --vp-c-caution-1: var(--vp-c-warning-1);
+  --vp-c-caution-2: var(--vp-c-warning-2);
+  --vp-c-caution-3: var(--vp-c-warning-3);
+  --vp-c-caution-soft: var(--vp-c-warning-soft);
+
+  /* -------- Code blocks -------- */
+  --vp-code-bg: #F5F5F5;
+  --vp-code-color: #1D1B20;
+  --vp-code-block-bg: #1D1B20;        /* Code block on dark bg even in light mode for high-contrast */
+  --vp-code-block-color: #E6E0E9;
+
+  /* -------- Button — Primary (use brand) -------- */
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-text: #FFFFFF;
+  --vp-button-brand-bg: var(--vp-c-brand-1);
+  --vp-button-brand-hover-border: transparent;
+  --vp-button-brand-hover-text: #FFFFFF;
+  --vp-button-brand-hover-bg: var(--vp-c-brand-2);
+  --vp-button-brand-active-border: transparent;
+  --vp-button-brand-active-text: #FFFFFF;
+  --vp-button-brand-active-bg: var(--vp-c-brand-3);
+}
+
+/* ============================================================
+ * Dark mode — M3 dark tokens
+ * ============================================================ */
+.dark {
+  /* Brand — Primary Blue dark variants */
+  --vp-c-brand-1: #98A6D4;            /* Primary/80 — main in dark */
+  --vp-c-brand-2: #6E84C4;            /* Primary/70 — hover */
+  --vp-c-brand-3: #C1C9E5;            /* Primary/90 — active */
+  --vp-c-brand-soft: rgba(29, 71, 164, 0.16);
+  --vp-c-brand-1-rgb: 152, 166, 212;
+
+  /* Surface + text — M3 dark */
+  --vp-c-bg: #141218;
+  --vp-c-bg-alt: #1D1B20;             /* Neutral/10 */
+  --vp-c-bg-soft: #211F26;
+  --vp-c-bg-elv: #36343B;             /* Elevated surface */
+  --vp-c-text-1: #E6E0E9;             /* On Surface dark */
+  --vp-c-text-2: #C9C5CA;
+  --vp-c-text-3: #938F94;
+  --vp-c-border: #36343B;
+  --vp-c-divider: #36343B;
+  --vp-c-gutter: #211F26;
+
+  /* Default */
+  --vp-c-default-1: var(--vp-c-text-1);
+  --vp-c-default-2: var(--vp-c-text-2);
+  --vp-c-default-3: var(--vp-c-text-3);
+  --vp-c-default-soft: var(--vp-c-bg-soft);
+
+  /* Semantic — dark M3 variants */
+  --vp-c-tip-1: #9ECEA1;              /* Tertiary/80 */
+  --vp-c-tip-2: #8AC38D;
+  --vp-c-tip-3: #79B87A;
+  --vp-c-tip-soft: rgba(100, 150, 100, 0.16);
+
+  --vp-c-note-1: var(--vp-c-brand-1);
+  --vp-c-note-2: var(--vp-c-brand-2);
+  --vp-c-note-3: var(--vp-c-brand-3);
+  --vp-c-note-soft: var(--vp-c-brand-soft);
+
+  --vp-c-warning-1: #FDF597;          /* Secondary/80 */
+  --vp-c-warning-2: #FCF16B;
+  --vp-c-warning-3: #F9EC46;
+  --vp-c-warning-soft: rgba(251, 217, 22, 0.16);
+
+  --vp-c-danger-1: #F2B8B5;           /* Error/80 */
+  --vp-c-danger-2: #EC928E;
+  --vp-c-danger-3: #E46962;
+  --vp-c-danger-soft: rgba(179, 38, 30, 0.24);
+
+  --vp-c-important-1: var(--vp-c-danger-1);
+  --vp-c-important-2: var(--vp-c-danger-2);
+  --vp-c-important-3: var(--vp-c-danger-3);
+  --vp-c-important-soft: var(--vp-c-danger-soft);
+
+  --vp-c-caution-1: var(--vp-c-warning-1);
+  --vp-c-caution-2: var(--vp-c-warning-2);
+  --vp-c-caution-3: var(--vp-c-warning-3);
+  --vp-c-caution-soft: var(--vp-c-warning-soft);
+
+  /* Code blocks */
+  --vp-code-bg: #211F26;
+  --vp-code-color: #E6E0E9;
+  --vp-code-block-bg: #141218;
+  --vp-code-block-color: #E6E0E9;
+
+  /* Button — Primary in dark */
+  --vp-button-brand-text: #1D1B20;    /* Dark text on light-Primary background — M3 onPrimary */
+  --vp-button-brand-bg: var(--vp-c-brand-1);
+  --vp-button-brand-hover-bg: var(--vp-c-brand-2);
+  --vp-button-brand-active-bg: var(--vp-c-brand-3);
+}
+
+/* ============================================================
+ * Typography sizing — match M3 type scale
+ * VitePress uses these for hero + headings
+ * ============================================================ */
+:root {
+  --vp-font-size-base: 16px;
+  --vp-line-height-base: 1.5;
+}
+
+/* ============================================================
+ * Footer: copyright line and funding notice
+ * VitePress hides the footer on every page with a sidebar, and every
+ * handbook page has one. The footer carries the funding notice, so it
+ * shows here, right of the sidebar like the content.
+ * ============================================================ */
+#app .VPFooter.has-sidebar {
+  display: block;
+}
+
+@media (min-width: 960px) {
+  #app .VPFooter.has-sidebar {
+    padding-left: calc(var(--vp-sidebar-width) + 32px);
+  }
+}
+
+@media (min-width: 1440px) {
+  #app .VPFooter.has-sidebar {
+    padding-left: calc((100vw - var(--vp-layout-max-width)) / 2 + var(--vp-sidebar-width) + 32px);
+  }
+}
+
+/* The funding notice in the footer message, see fundingFooter() in
+ * config.ts. The logos sit in one row with space between them and wrap on
+ * narrow screens. The EU flag is taller than the city logo, because the
+ * emblem must be at least as large as any other logo beside it, measured in
+ * height or width (Regulation (EU) 2021/1060, Annex IX). Each logo
+ * exists for the light and the dark theme, and only one of the pair shows. */
+.VPFooter .funding-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px 32px;
+  margin-bottom: 12px;
+}
+
+.VPFooter .funding-eu {
+  height: 48px;
+  width: auto;
+}
+
+.VPFooter .funding-city {
+  height: 36px;
+  width: auto;
+}
+
+.VPFooter .funding-text {
+  display: block;
+  max-width: 720px;
+  margin: 0 auto 8px;
+}
+
+.VPFooter .funding-dark {
+  display: none;
+}
+
+/* The imprint and the privacy notice, see legalLinks() in config.ts. One line
+ * below the funding notice, on every page. */
+.VPFooter .legal-links {
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.dark .VPFooter .funding-light {
+  display: none;
+}
+
+.dark .VPFooter .funding-dark {
+  display: inline;
+}
