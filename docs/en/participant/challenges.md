@@ -25,7 +25,7 @@ While the answer is not scored, you replace it with **Change answer**. You can c
 | **Audio** | You tap **Record voice message** or **Choose audio file**. |
 | **Video** | You tap **Record video** or **Choose from gallery**. |
 
-For Photo, Audio and Video you can also answer with text. Tap **Photo not working? Then answer with text.**, **Recording not working? Then answer with text.** or **Video not working? Then answer with text.** In **Your answer as text** you write at most 5000 characters. You can send the file, the text or both. At least one is required.
+For Photo, Audio and Video you can also answer with text. Tap **Can't take a photo? Then answer with a text.**, **Can't record audio? Then answer with a text.** or **Can't record a video? Then answer with a text.** In **Your answer as text** you write at most 5000 characters. You can send the file, the text or both. At least one is required.
 
 Older runs may still show **Creative**. You answer these like Photo challenges with a photo, text or both. In the library these challenges are now Photo challenges. Runs that already started keep their old type.
 
