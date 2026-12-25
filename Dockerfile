@@ -6,7 +6,7 @@
 # The base path is the ONLY difference; VitePress reads it from $BASE.
 
 # ── Build ────────────────────────────────────────────────────────────────────
-FROM node:22-alpine AS build
+FROM node:26-alpine AS build
 
 # VitePress reads each page's last-commit date for the "Zuletzt aktualisiert"
 # footer — without git in the image the build dies with `spawn git ENOENT`.
