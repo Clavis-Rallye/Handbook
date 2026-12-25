@@ -44,7 +44,7 @@ After **Submit answer** the page shows one message above the submitted answer. N
 
 ## Photos and recordings
 
-The app stores a photo without its location and without data about the device. If a photo is too large, the app tells you. Take it again with a lower resolution.
+The app stores a photo without its location and without data about the device. JPEG, PNG, WebP and GIF are accepted. If a photo is too large, the app tells you. Take it again with a lower resolution.
 
 If an answer shows **Medium removed**, the administrator of the organization deleted the file. The answer and its points stay.
 

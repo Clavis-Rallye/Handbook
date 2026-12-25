@@ -300,6 +300,7 @@ function sidebarDE() {
       { text: 'Barrierefreiheit', link: '/barrierefreiheit' }
     ]},
     { text: 'Versionen', collapsed: false, items: [
+      { text: '0.10.3', link: '/releases/0.10.3' },
       { text: '0.10.2', link: '/releases/0.10.2' },
       { text: '0.10.1', link: '/releases/0.10.1' },
       { text: '0.10.0', link: '/releases/0.10.0' },
@@ -380,6 +381,7 @@ function sidebarEN() {
       { text: 'Accessibility', link: '/en/accessibility' }
     ]},
     { text: 'Releases', collapsed: false, items: [
+      { text: '0.10.3', link: '/en/releases/0.10.3' },
       { text: '0.10.2', link: '/en/releases/0.10.2' },
       { text: '0.10.1', link: '/en/releases/0.10.1' },
       { text: '0.10.0', link: '/en/releases/0.10.0' },

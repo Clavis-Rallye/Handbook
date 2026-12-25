@@ -51,7 +51,7 @@ Den Prüfwert eines Eintrags zeigt **Details anzeigen**. Die ganze Kette prüft 
 docker exec clavis-api python -m app.tools.verify_audit_log /var/log/clavis
 ```
 
-Der Befehl endet mit dem Code 0, wenn die Kette stimmt, und mit 1, wenn sie gebrochen ist.
+Der Befehl endet mit dem Code 0, wenn die Kette stimmt, und mit 1, wenn sie gebrochen ist. Der Code 3 heißt: Die Kette stimmt, aber alte Dateien fehlen, und die Aufbewahrungsfrist erklärt das nicht.
 
 ## Aufbewahrung
 
