@@ -25,7 +25,7 @@ Solange die Antwort nicht bewertet ist, ersetzt ihr sie mit **Antwort ändern**.
 | **Audio** | Du tippst auf **Sprachnachricht aufnehmen** oder **Audiodatei wählen**. |
 | **Video** | Du tippst auf **Video aufnehmen** oder **Aus Galerie wählen**. |
 
-Bei Foto, Audio und Video kannst du auch mit Text antworten. Tippe auf **Foto klappt nicht? Dann antworte mit Text.**, **Aufnahme klappt nicht? Dann antworte mit Text.** oder **Video klappt nicht? Dann antworte mit Text.** Im Feld **Deine Antwort als Text** schreibst du höchstens 5000 Zeichen. Du kannst die Datei, den Text oder beides senden. Mindestens eines davon ist nötig.
+Bei Foto, Audio und Video kannst du auch mit Text antworten. Tippe auf **Kannst du kein Foto machen? Dann antworte mit einem Text.**, **Kannst du keine Aufnahme machen? Dann antworte mit einem Text.** oder **Kannst du kein Video machen? Dann antworte mit einem Text.** Im Feld **Deine Antwort als Text** schreibst du höchstens 5000 Zeichen. Du kannst die Datei, den Text oder beides senden. Mindestens eines davon ist nötig.
 
 In älteren Läufen kann noch **Kreativ** stehen. Dort antwortest du wie bei Foto mit einem Foto, Text oder beidem. In der Bibliothek sind diese Aufgaben jetzt Foto-Aufgaben. Bereits gestartete Läufe behalten ihren alten Typ.
 
