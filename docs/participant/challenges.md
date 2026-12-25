@@ -44,7 +44,7 @@ Nach **Antwort senden** zeigt die Seite eine Meldung über der gesendeten Antwor
 
 ## Fotos und Aufnahmen
 
-Die App speichert ein Foto ohne Aufnahmeort und ohne Angaben zum Gerät. Ist ein Foto zu groß, sagt die App das. Nimm es dann mit geringerer Auflösung auf.
+Die App speichert ein Foto ohne Aufnahmeort und ohne Angaben zum Gerät. Erlaubt sind JPEG, PNG, WebP und GIF. Ist ein Foto zu groß, sagt die App das. Nimm es dann mit geringerer Auflösung auf.
 
 Steht an einer Antwort **Medium entfernt**, hat die Verwaltung der Organisation die Datei gelöscht. Die Antwort und ihre Punkte bleiben.
 

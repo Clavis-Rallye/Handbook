@@ -28,6 +28,8 @@ You send a photo as your answer, and the app refuses it. You read: "This file is
 
 The same file fails again on the next try. Do not send it again. Take the photo again or choose another file. The form keeps what you entered. You do not have to type anything again.
 
+Does the message say that your photo is in the HEIC format? Then take it with **Take photo** or choose a JPEG photo. HEIC is a format in which some phones store their photos. Clavis does not accept it.
+
 ## Changed device or closed page
 
 - **Closed page, same browser.** Open the join link again. The app still knows you and takes you to your team.

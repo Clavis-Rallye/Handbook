@@ -51,7 +51,7 @@ Each entry of the audit category carries a checksum (HMAC). The checksum of the 
 docker exec clavis-api python -m app.tools.verify_audit_log /var/log/clavis
 ```
 
-The command ends with code 0 when the chain is intact and with 1 when it is broken.
+The command ends with code 0 when the chain is intact and with 1 when it is broken. Code 3 means: the chain is intact, but old files are missing, and the retention period does not explain it.
 
 ## Retention
 

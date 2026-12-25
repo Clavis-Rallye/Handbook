@@ -28,6 +28,8 @@ Du sendest ein Foto als Antwort, und die App lehnt es ab. Du liest: „Diese Dat
 
 Dieselbe Datei scheitert beim nächsten Versuch wieder. Sende sie nicht noch einmal. Mach das Foto neu oder wähle eine andere Datei. Das Formular behält, was du eingegeben hast. Du musst nichts noch einmal tippen.
 
+Liest du, dass dein Foto im Format HEIC ist? Dann nimm es über **Foto aufnehmen** auf oder wähle ein Foto im Format JPEG. HEIC ist ein Format, in dem manche Handys ihre Fotos speichern. Clavis nimmt es nicht an.
+
 ## Gerät gewechselt oder Seite geschlossen
 
 - **Seite geschlossen, gleicher Browser.** Öffne den Beitritts-Link erneut. Die App kennt dich noch und führt dich in dein Team.
